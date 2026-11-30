@@ -41,6 +41,7 @@ permissions:
 jobs:
   qcom-preflight-checks:
     uses: qualcomm-linux-stg/qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@armor-exception
+    with:
       # ✅ Preflight Checkers
       enable-semgrep-scan: ${{ inputs.enable-semgrep-scan }}
       semgrep-cli-options: ${{ inputs.semgrep-cli-options }}
