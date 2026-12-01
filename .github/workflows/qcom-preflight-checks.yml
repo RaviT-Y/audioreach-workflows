@@ -33,7 +33,7 @@ on:
         default: true
       armor-checker-options:
         type: string
-        default: '{"build-script":"ci/build.sh"}'
+        default: '{"build-script":"ci/build.sh","runs-on":{"group":"GHA-AudioReach-SelfHosted-RG","labels":["self-hosted", "audior-prd-u2204-x64-large-od-ephem"]}}'
 permissions:
   contents: read
   security-events: write
